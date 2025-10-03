@@ -1,0 +1,6 @@
+C:\Users\tanulo\source\repos\Dobo-Nagy Imre_Dolgozat\feladat 4\bin\Debug\feladat 4.exe.config
+C:\Users\tanulo\source\repos\Dobo-Nagy Imre_Dolgozat\feladat 4\bin\Debug\feladat 4.exe
+C:\Users\tanulo\source\repos\Dobo-Nagy Imre_Dolgozat\feladat 4\bin\Debug\feladat 4.pdb
+C:\Users\tanulo\source\repos\Dobo-Nagy Imre_Dolgozat\feladat 4\obj\Debug\feladat 4.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\Dobo-Nagy Imre_Dolgozat\feladat 4\obj\Debug\feladat 4.exe
+C:\Users\tanulo\source\repos\Dobo-Nagy Imre_Dolgozat\feladat 4\obj\Debug\feladat 4.pdb
